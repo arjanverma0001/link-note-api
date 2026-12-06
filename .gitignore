@@ -1,0 +1,9 @@
+# Ignore dependency folders
+node_modules/
+
+# Ignore environment and secret files
+.env
+secret.json
+
+# Ignore OS-specific files
+.DS_Store
